@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ayan Pasha — Digital Marketing Executive, Performance & Paid Media</title>
+<meta name="description" content="Ayan Pasha is a Dubai-based digital marketing executive running Google Ads, Meta Ads and LinkedIn Ads for US brands including iHeartRadio, Roku and Pandora, plus SEO and social media for UAE businesses.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#EEF0F3;
+  --ink:#10131A;
+  --cobalt:#2633F2;
+  --cobalt-deep:#151C9E;
+  --amber:#FFC23D;
+  --mute:#5C6370;
+  --line:rgba(16,19,26,.14);
+  --iheart:#C6002B; --roku:#6C1AB1; --pandora:#1F3C88;
+  --display:"Archivo",system-ui,sans-serif;
+  --body:"Instrument Sans",system-ui,sans-serif;
+  --pad:clamp(20px,5vw,72px);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--ink);font:400 17px/1.6 var(--body);overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px;border-radius:2px}
+.wrap{padding-inline:var(--pad)}
+.d{font-family:var(--display);font-stretch:125%;font-weight:900;line-height:.86;letter-spacing:-.02em}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* nav */
+.nav{position:fixed;inset:0 0 auto;z-index:50;display:flex;align-items:center;justify-content:space-between;gap:24px;padding:18px var(--pad);color:#fff;mix-blend-mode:difference}
+.nav .brand{font:800 15px/1 var(--display);font-stretch:125%;text-decoration:none;letter-spacing:.01em}
+.nav ul{display:flex;gap:28px;list-style:none}
+.nav ul a{font-size:15px;text-decoration:none;opacity:.85}
+.nav ul a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:13px 22px;border-radius:999px;font:600 15px/1 var(--body);text-decoration:none;border:1.5px solid currentColor;transition:background .25s,color .25s}
+.nav .btn{padding:10px 18px}
+.btn.solid{background:var(--amber);border-color:var(--amber);color:var(--ink)}
+.btn.solid:hover{background:#fff;border-color:#fff}
+.btn.ghost:hover{background:#fff;color:var(--ink);border-color:#fff}
+@media (max-width:860px){.nav ul{display:none}}
+
+/* hero */
+.hero{background:var(--cobalt);color:#fff;min-height:100svh;display:grid;grid-template-rows:1fr auto;padding-top:96px;position:relative;overflow:hidden}
+.hero-name{font-size:clamp(64px,17.2vw,300px);padding-inline:calc(var(--pad) - .04em);margin-top:auto;white-space:nowrap}
+.hero-name .row{display:block;overflow:hidden;padding-bottom:.04em}
+.hero-name .ch{display:inline-block;will-change:transform}
+.hero-name .row:last-child{color:var(--amber)}
+.hero-top{display:grid;grid-template-columns:1fr auto;align-items:end;gap:32px;padding:0 var(--pad) clamp(24px,4vw,48px)}
+.hero-top p{font-size:clamp(19px,1.9vw,26px);line-height:1.35;max-width:30ch}
+.hero-top p strong{font-weight:600}
+.portrait{width:clamp(110px,13vw,190px);aspect-ratio:311/366;border-radius:10px;overflow:hidden;background:#fff;transform:rotate(3deg);box-shadow:0 20px 40px rgba(5,8,60,.35)}
+.portrait img{width:100%;height:100%;object-fit:cover}
+.hero-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;padding:22px var(--pad) 26px;border-top:1px solid rgba(255,255,255,.25);margin-top:clamp(20px,3vw,36px)}
+.hero-foot .live{display:flex;align-items:center;gap:12px;font-size:15px}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--amber);box-shadow:0 0 0 0 rgba(255,194,61,.7);animation:ping 2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 12px rgba(255,194,61,0)}100%{box-shadow:0 0 0 0 rgba(255,194,61,0)}}
+.hero-foot .ctas{display:flex;gap:12px;flex-wrap:wrap}
+
+/* marquee */
+.marquee{background:var(--ink);color:var(--paper);overflow:hidden;padding:22px 0;border-block:1px solid #000}
+.marquee .track{display:flex;width:max-content;animation:slide 38s linear infinite}
+.marquee span{font:800 clamp(22px,2.6vw,36px)/1 var(--display);font-stretch:110%;padding-inline:28px;white-space:nowrap}
+.marquee span:nth-child(even){color:transparent;-webkit-text-stroke:1.2px var(--paper)}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* sections */
+section{position:relative}
+.sec{padding-block:clamp(88px,12vw,170px)}
+.h2{font-size:clamp(46px,8.4vw,136px);margin-bottom:clamp(28px,4vw,56px)}
+.lede{font-size:clamp(19px,1.7vw,23px);line-height:1.5;max-width:58ch}
+.muted{color:var(--mute)}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(32px,6vw,96px);align-items:start}
+.about-grid .lede+.lede{margin-top:1.1em}
+.facts{display:grid;grid-template-columns:1fr 1fr;border-top:2px solid var(--ink)}
+.fact{padding:22px 0 26px;border-bottom:1px solid var(--line)}
+.fact:nth-child(odd){padding-right:20px;border-right:1px solid var(--line)}
+.fact:nth-child(even){padding-left:20px}
+.fact b{display:block;font:900 clamp(40px,4.6vw,68px)/1 var(--display);font-stretch:125%;margin-bottom:8px}
+.fact span{font-size:15px;color:var(--mute);line-height:1.4;display:block}
+.awards{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
+.award{display:flex;align-items:center;gap:12px;background:var(--ink);color:var(--paper);border-radius:999px;padding:10px 20px 10px 12px;font-weight:500}
+.award i{width:28px;height:28px;border-radius:50%;background:var(--amber);display:grid;place-items:center;font-style:normal;color:var(--ink);font-size:14px}
+
+/* campaigns */
+.work-intro{display:grid;grid-template-columns:1fr auto;gap:32px;align-items:end}
+.legend{display:flex;flex-wrap:wrap;gap:10px;justify-content:flex-end}
+.legend span{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--mute)}
+.legend span::before{content:"";width:10px;height:10px;border-radius:2px;background:var(--c)}
+.runs{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.runs div{background:var(--ink);color:var(--paper);border-radius:16px;padding:16px 22px}
+.runs dt{font-size:14px;opacity:.7}
+.runs dd{font:900 clamp(24px,2.4vw,34px)/1.1 var(--display);font-stretch:118%;color:var(--amber)}
+.client .logo{height:clamp(52px,5.6vw,84px);width:auto;filter:brightness(0) invert(1);margin-bottom:26px}
+.hpin{height:100svh;overflow:hidden;display:flex;align-items:center;background:var(--paper)}
+.htrack{display:flex;gap:22px;padding-inline:var(--pad);align-items:stretch;will-change:transform}
+.client{flex:0 0 min(560px,86vw);background:var(--c);color:#fff;border-radius:22px;padding:clamp(28px,3vw,44px);display:flex;flex-direction:column;justify-content:space-between;min-height:min(600px,78svh)}
+.client .d{font-size:clamp(44px,5.4vw,84px);font-stretch:100%;margin-bottom:22px}
+.client p{font-size:17px;line-height:1.5;opacity:.92;max-width:42ch}
+.client .need{margin-top:24px;padding-top:20px;border-top:1px solid rgba(255,255,255,.3)}
+.client .need h4{font:600 15px/1.2 var(--body);opacity:.75;margin-bottom:10px}
+.client .need ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.client .need li{border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:6px 14px;font-size:14px}
+.camp{flex:0 0 min(380px,82vw);background:#fff;border-radius:22px;padding:28px;display:flex;flex-direction:column;border:1px solid var(--line);position:relative;overflow:hidden;min-height:min(600px,78svh)}
+.camp::before{content:"";position:absolute;inset:0 0 auto;height:6px;background:var(--c)}
+.camp .top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:26px;font-size:14px}
+.camp .top .who{color:var(--c);font-weight:600}
+.obj{display:inline-flex;align-items:center;gap:8px;background:color-mix(in srgb,var(--c) 10%,#fff);color:var(--c);border-radius:999px;padding:6px 12px;font-weight:600}
+.camp h3{font:850 clamp(30px,2.6vw,40px)/.95 var(--display);font-stretch:112%;letter-spacing:-.015em;margin-bottom:12px}
+.camp .pitch{color:var(--mute);font-size:16px;line-height:1.5;margin-bottom:22px}
+.camp dl{margin-top:auto;display:grid;gap:0;border-top:1px solid var(--line)}
+.camp dl div{display:grid;grid-template-columns:104px 1fr;gap:12px;padding:11px 0;border-bottom:1px solid var(--line);font-size:14.5px;line-height:1.4}
+.camp dt{color:var(--mute)}
+.camp dd{font-weight:500}
+.plat{display:flex;gap:6px;flex-wrap:wrap}
+.plat b{font-weight:600;background:var(--paper);border-radius:6px;padding:2px 8px;font-size:13px}
+.endcap{flex:0 0 min(420px,82vw);display:flex;flex-direction:column;justify-content:center;gap:18px;padding:28px}
+.endcap p{font-size:18px;line-height:1.5}
+.note{margin-top:28px;font-size:15px;color:var(--mute);max-width:70ch}
+@media (max-width:860px){
+  .hpin{height:auto;padding-block:8px 40px}
+  .htrack{flex-direction:column;width:100%}
+  .client,.camp,.endcap{flex-basis:auto;min-height:0;width:100%}
+  .work-intro{grid-template-columns:1fr}.legend{justify-content:flex-start}
+}
+
+/* SEO */
+.seo{background:var(--ink);color:var(--paper)}
+.seo .muted{color:#9AA1AE}
+.seo-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(36px,6vw,96px);align-items:start}
+.seo-meta{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 34px}
+.seo-meta span{border:1px solid rgba(238,240,243,.25);border-radius:999px;padding:6px 14px;font-size:14px}
+.steps{list-style:none;counter-reset:s;border-top:1px solid rgba(238,240,243,.2)}
+.steps li{counter-increment:s;display:grid;grid-template-columns:48px 1fr;gap:12px;padding:18px 0;border-bottom:1px solid rgba(238,240,243,.2)}
+.steps li::before{content:counter(s);font:800 26px/1 var(--display);font-stretch:125%;color:var(--amber)}
+.steps b{display:block;font-weight:600;margin-bottom:4px}
+.steps span{color:#B9BFCA;font-size:15.5px;line-height:1.5}
+.serp{background:#fff;color:#202124;border-radius:18px;padding:22px 22px 10px;position:sticky;top:96px;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.serp .bar{display:flex;align-items:center;gap:12px;border:1px solid #dfe1e5;border-radius:999px;padding:11px 18px;font-size:15px;margin-bottom:16px}
+.serp .bar svg{flex:none}
+.serp .typed{border-right:2px solid #202124;padding-right:2px;white-space:nowrap;overflow:hidden}
+.kw{display:grid;grid-template-columns:1fr auto;gap:16px;align-items:center;padding:14px 12px;border-top:1px solid #eceef1;border-radius:12px;transition:background .35s}
+.kw.on{background:#F1F2FF;border-top-color:transparent}
+.kw .q{font-size:12.5px;color:#70757a;margin-bottom:3px}
+.kw .t{font-size:16px;line-height:1.3;color:#1a0dab}
+.kw .u{font-size:13px;color:#4d5156;margin-top:3px}
+.kw .stars{color:#E7A100;margin-left:6px;white-space:nowrap}
+.kw .rank{text-align:right;min-width:74px}
+.kw .rank b{display:block;font:900 34px/1 var(--display);font-stretch:125%;color:var(--cobalt)}
+.kw .rank.ai b{background:linear-gradient(90deg,#4285F4,#9B72CB,#D96570);-webkit-background-clip:text;background-clip:text;color:transparent}
+.kw .rank span{font-size:11.5px;color:#70757a;line-height:1.2;display:block;margin-top:4px;max-width:90px;margin-left:auto}
+.serp small{display:block;color:#70757a;font-size:12.5px;padding:10px 4px 8px}
+@media (max-width:960px){.seo-grid{grid-template-columns:1fr}.serp{position:relative;top:0}}
+
+/* instagram */
+.ig-grid{display:grid;grid-template-columns:auto 1fr;gap:clamp(40px,7vw,110px);align-items:center}
+.phone{width:min(330px,80vw);aspect-ratio:9/18.5;background:var(--ink);border-radius:46px;padding:12px;box-shadow:0 40px 80px rgba(16,19,26,.25);transform:rotate(-4deg)}
+.screen{background:#fff;border-radius:36px;height:100%;overflow:hidden;padding:46px 14px 14px;position:relative}
+.screen::before{content:"";position:absolute;top:14px;left:50%;width:84px;height:22px;margin-left:-42px;border-radius:12px;background:var(--ink)}
+.ig-head{display:flex;align-items:center;gap:14px;margin-bottom:12px}
+.ig-av{width:58px;height:58px;border-radius:50%;padding:3px;background:conic-gradient(var(--amber),#F2541B,#C3277A,var(--cobalt),var(--amber))}
+.ig-av span{display:grid;place-items:center;width:100%;height:100%;border-radius:50%;background:var(--ink);color:#fff;font:900 17px/1 var(--display);font-stretch:125%;border:3px solid #fff}
+.ig-stats{display:flex;gap:14px;text-align:center;font-size:11px;color:#555}
+.ig-stats b{display:block;font-size:15px;color:#111}
+.ig-bio{font-size:12px;line-height:1.4;margin-bottom:12px;color:#222}
+.ig-bio b{display:block}
+.ig-tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:3px}
+.tile{aspect-ratio:4/5;border-radius:3px;display:grid;place-items:end start;padding:6px;font:800 10px/1.05 var(--display);font-stretch:110%;color:#fff}
+.tile:nth-child(1){background:var(--cobalt)}
+.tile:nth-child(2){background:var(--amber);color:var(--ink)}
+.tile:nth-child(3){background:var(--ink)}
+.tile:nth-child(4){background:#E8E2D6;color:var(--ink)}
+.tile:nth-child(5){background:#F2541B}
+.tile:nth-child(6){background:var(--cobalt-deep)}
+.tile:nth-child(7){background:var(--ink)}
+.tile:nth-child(8){background:var(--cobalt)}
+.tile:nth-child(9){background:var(--amber);color:var(--ink)}
+.pillars{display:grid;grid-template-columns:repeat(2,1fr);gap:0;border-top:2px solid var(--ink);margin-top:36px}
+.pillars div{padding:20px 20px 22px 0;border-bottom:1px solid var(--line)}
+.pillars div:nth-child(odd){border-right:1px solid var(--line)}
+.pillars div:nth-child(even){padding-left:20px}
+.pillars b{display:block;font:800 21px/1.1 var(--display);font-stretch:110%;margin-bottom:6px}
+.pillars span{color:var(--mute);font-size:15.5px;line-height:1.5}
+.ig-copy{min-width:0}
+@media (max-width:1100px){.ig-grid{grid-template-columns:1fr;justify-items:center}.ig-copy{justify-self:stretch}}
+
+/* services */
+.svc{list-style:none;border-top:2px solid var(--ink)}
+.svc li{border-bottom:1px solid var(--line)}
+.svc button{all:unset;box-sizing:border-box;width:100%;cursor:pointer;display:grid;grid-template-columns:1fr auto;align-items:center;gap:20px;padding:clamp(18px,2.2vw,28px) 0}
+.svc .t{font:900 clamp(30px,4.6vw,70px)/.95 var(--display);font-stretch:118%;letter-spacing:-.015em;transition:color .25s,transform .35s cubic-bezier(.2,.7,.2,1)}
+.svc li:hover .t{color:var(--cobalt);transform:translateX(12px)}
+.svc .pm{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--ink);display:grid;place-items:center;font-size:22px;transition:transform .35s,background .25s,color .25s}
+.svc li.open .pm{transform:rotate(45deg);background:var(--ink);color:var(--paper)}
+.svc .body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s cubic-bezier(.2,.7,.2,1)}
+.svc li.open .body{grid-template-rows:1fr}
+.svc .body>div{overflow:hidden}
+.svc .inner{display:grid;grid-template-columns:1.2fr 1fr;gap:32px;padding:0 0 30px}
+.svc .inner p{font-size:18px;max-width:52ch}
+.svc .inner ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px;align-content:start}
+.svc .inner li{border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:14.5px}
+@media (max-width:760px){.svc .inner{grid-template-columns:1fr}}
+
+/* experience */
+.exp{background:#E3E6EB}
+.timeline{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.timeline>li{background:var(--paper);border-radius:22px;padding:30px;display:flex;flex-direction:column;gap:12px;border:1px solid var(--line)}
+.timeline .when{font-weight:600;color:var(--cobalt)}
+.timeline h3{font:850 clamp(24px,2.2vw,32px)/1 var(--display);font-stretch:110%}
+.timeline .org{color:var(--mute);font-size:15px}
+.timeline ul{list-style:disc;padding-left:18px;color:#2D323C;font-size:15.5px;display:grid;gap:6px;margin-top:6px}
+.tools{margin-top:56px;display:grid;grid-template-columns:repeat(3,1fr);gap:40px 22px}
+.tools div{border-top:2px solid var(--ink);padding-top:16px}
+.tools h4{font:600 15px/1.2 var(--body);color:var(--mute);margin-bottom:10px}
+.tools p{font-size:17px;font-weight:500}
+@media (max-width:960px){.timeline,.tools{grid-template-columns:1fr}}
+
+/* contact */
+.contact{background:var(--cobalt);color:#fff;overflow:hidden}
+.contact .big{font-size:clamp(56px,12vw,210px);margin-bottom:40px}
+.contact .big span{display:block}
+.contact .big span:last-child{color:var(--amber)}
+.mail{display:inline-block;font:800 clamp(22px,3.6vw,52px)/1.1 var(--display);font-stretch:105%;text-decoration:none;border-bottom:3px solid var(--amber);padding-bottom:6px;word-break:break-all}
+.mail:hover{color:var(--amber)}
+.cgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:clamp(48px,6vw,84px);border-top:1px solid rgba(255,255,255,.3)}
+.cgrid a,.cgrid div{display:block;padding:22px 20px 24px 0;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.3)}
+.cgrid small{display:block;opacity:.7;font-size:14px;margin-bottom:6px}
+.cgrid b{font-weight:600;font-size:17px}
+.cgrid a:hover b{color:var(--amber)}
+.contact .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:40px}
+footer{background:var(--cobalt-deep);color:rgba(255,255,255,.75);font-size:14px;padding:22px var(--pad);display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+@media (max-width:860px){.cgrid{grid-template-columns:1fr 1fr}.about-grid{grid-template-columns:1fr}}
+
+/* reveal helpers (JS adds .js to html) */
+.js .rv{opacity:0;transform:translateY(40px)}
+@media (prefers-reduced-motion:reduce){
+  .marquee .track,.dot{animation:none}
+  .js .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js')</script>
+
+<nav class="nav" aria-label="Main">
+  <a class="brand" href="#top">Ayan Pasha</a>
+  <ul>
+    <li><a href="#about">About</a></li>
+    <li><a href="#work">Campaigns</a></li>
+    <li><a href="#seo">SEO</a></li>
+    <li><a href="#social">Instagram</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <a class="btn ghost" href="Ayan_Pasha_Digital_Marketing_Executive_Resume.pdf" download>Resume</a>
+</nav>
+
+<main id="top">
+<!-- HERO -->
+<header class="hero">
+  <div class="hero-top">
+    <p>Digital marketing executive in Dubai. <strong>I set up, traffic and optimise paid media</strong> for US brands like iHeartRadio, Roku and Pandora.</p>
+    <div class="portrait"><img src="ayan-pasha.png" alt="Portrait of Ayan Pasha" width="311" height="366"></div>
+  </div>
+  <h1 class="hero-name d" aria-label="Ayan Pasha">
+    <span class="row" aria-hidden="true">AYAN</span>
+    <span class="row" aria-hidden="true">PASHA</span>
+  </h1>
+  <div class="hero-foot">
+    <div class="live"><span class="dot" aria-hidden="true"></span>Open to performance and paid media roles in the UAE</div>
+    <div class="ctas">
+      <a class="btn solid" href="#work">See the campaigns</a>
+      <a class="btn ghost" href="Ayan_Pasha_Digital_Marketing_Executive_Resume.pdf" download>Download resume (PDF)</a>
+    </div>
+  </div>
+</header>
+
+<div class="marquee" aria-label="Platforms I work in">
+  <div class="track">
+    <span>Google Ads</span><span>Meta Ads</span><span>LinkedIn Ads</span><span>Google Ad Manager</span><span>CM360</span><span>Salesforce</span><span>LiveIntent</span><span>Lotame</span><span>Cerebrus</span><span>Rank Math</span><span>Brevo</span><span>WordPress</span><span>Google Analytics 4</span><span>Tag Manager</span><span>Looker Studio</span><span>Search Console</span>
+    <span aria-hidden="true">Google Ads</span><span aria-hidden="true">Meta Ads</span><span aria-hidden="true">LinkedIn Ads</span><span aria-hidden="true">Google Ad Manager</span><span aria-hidden="true">CM360</span><span aria-hidden="true">Salesforce</span><span aria-hidden="true">LiveIntent</span><span aria-hidden="true">Lotame</span><span aria-hidden="true">Cerebrus</span><span aria-hidden="true">Rank Math</span><span aria-hidden="true">Brevo</span><span aria-hidden="true">WordPress</span><span aria-hidden="true">Google Analytics 4</span><span aria-hidden="true">Tag Manager</span><span aria-hidden="true">Looker Studio</span><span aria-hidden="true">Search Console</span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about" class="sec wrap">
+  <h2 class="h2 d rv">About</h2>
+  <div class="about-grid">
+    <div>
+      <p class="lede rv">I've spent three years inside a performance agency, Theorem Digital Solutions, running paid campaigns for American entertainment brands. My days are campaign builds, trafficking, creative uploads, QA and the reporting that tells a client what to do next.</p>
+      <p class="lede rv muted">I joined as a media ops associate, was promoted to executive in March 2025, and now lead team stand-ups, clear blockers for traffickers and handle client escalations. Outside the agency I build WordPress sites, run Instagram accounts and do SEO for businesses here in Dubai.</p>
+    </div>
+    <div class="facts rv">
+      <div class="fact"><b data-count="3" data-suffix="+">3+</b><span>years in agency performance marketing</span></div>
+      <div class="fact"><b data-count="3">3</b><span>US entertainment brands managed</span></div>
+      <div class="fact"><b>$5K</b><span>monthly ad budget, between $4,500 and $5,000 USD</span></div>
+      <div class="fact"><b data-count="6" data-suffix="+">6+</b><span>months, my longest continuous campaign</span></div>
+      <div class="fact"><b data-count="3">3</b><span>ad platforms: Google, Meta, LinkedIn</span></div>
+      <div class="fact"><b data-count="6">6</b><span>ad-tech tools for serving, audiences and tracking</span></div>
+      <div class="awards">
+        <span class="award"><i aria-hidden="true">★</i>Rock Star Rookie, 2024</span>
+        <span class="award"><i aria-hidden="true">★</i>Super Squad of the Year, 2024</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CAMPAIGNS -->
+<section id="work" aria-labelledby="work-h">
+  <div class="wrap sec" style="padding-bottom:clamp(32px,4vw,56px)">
+    <div class="work-intro">
+      <div>
+        <h2 id="work-h" class="h2 d rv" style="margin-bottom:24px">Campaigns</h2>
+        <p class="lede rv">Each brand needs something different from paid media. A radio app wants installs and sign-ups, a streaming platform wants channel downloads and advertisers, a music service wants paying subscribers. Here's how the campaigns were built around those goals.</p>
+        <dl class="runs rv">
+          <div><dt>Monthly ad budget</dt><dd>$4,500–5,000 USD</dd></div>
+          <div><dt>Longest campaign</dt><dd>6+ months</dd></div>
+        </dl>
+      </div>
+      <div class="legend rv" aria-hidden="true">
+        <span style="--c:var(--iheart)">iHeartRadio</span>
+        <span style="--c:var(--roku)">Roku</span>
+        <span style="--c:var(--pandora)">Pandora</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="hpin">
+    <div class="htrack">
+
+      <!-- iHeartRadio -->
+      <article class="client" style="--c:var(--iheart)">
+        <div>
+          <h3><img class="logo" src="logos/iheartradio.svg" alt="iHeartRadio"></h3>
+          <p>The free audio app from iHeartMedia, America's largest radio company. Live AM/FM stations, artist radio, playlists and one of the biggest podcast networks in the US, all in one app.</p>
+        </div>
+        <div class="need">
+          <h4>What the brand needs from paid media</h4>
+          <ul><li>App installs</li><li>Registered listeners</li><li>Podcast discovery</li><li>Event buzz</li></ul>
+        </div>
+      </article>
+
+      <article class="camp" style="--c:var(--iheart)">
+        <div class="top"><span class="who">iHeartRadio</span><span class="obj">App installs</span></div>
+        <h3>Free radio, one tap away</h3>
+        <p class="pitch">Drive new installs of the iHeartRadio app from listeners who already stream music on mobile.</p>
+        <dl>
+          <div><dt>Platforms</dt><dd class="plat"><b>Google App campaigns</b><b>Meta</b></dd></div>
+          <div><dt>Audience</dt><dd>US adults 18–44, music and radio interests, Android and iOS</dd></div>
+          <div><dt>Creative</dt><dd>9:16 video of live stations, app store screenshots, local-station cutdowns</dd></div>
+          <div><dt>Optimised for</dt><dd>Cost per install and day-7 retention</dd></div>
+        </dl>
+      </article>
+
+      <article class="camp" style="--c:var(--iheart)">
+        <div class="top"><span class="who">iHeartRadio</span><span class="obj">Registrations</span></div>
+        <h3>Turn listeners into accounts</h3>
+        <p class="pitch">Move anonymous users to a free account, so they get favourites, presets and personalised stations.</p>
+        <dl>
+          <div><dt>Platforms</dt><dd class="plat"><b>Meta</b><b>Google Search</b></dd></div>
+          <div><dt>Audience</dt><dd>Site and app visitors without an account, lookalikes of registered users</dd></div>
+          <div><dt>Creative</dt><dd>Carousel of saved stations and playlists, “Create your free account” CTA</dd></div>
+          <div><dt>Optimised for</dt><dd>Cost per completed registration event</dd></div>
+        </dl>
+      </article>
+
+      <article class="camp" style="--c:var(--iheart)">
+        <div class="top"><span class="who">iHeartRadio</span><span class="obj">Awareness</span></div>
+        <h3>Podcast tune-in &amp; festival season</h3>
+        <p class="pitch">Build reach for new podcast launches and iHeartRadio's live events like Jingle Ball.</p>
+        <dl>
+          <div><dt>Platforms</dt><dd class="plat"><b>YouTube</b><b>Meta Reach</b></dd></div>
+          <div><dt>Audience</dt><dd>Genre-based interests, podcast listeners, event-city geo targeting</dd></div>
+          <div><dt>Creative</dt><dd>15s bumper and in-feed video, host clips, lineup announcements</dd></div>
+          <div><dt>Optimised for</dt><dd>Reach, frequency, video completion rate</dd></div>
+        </dl>
+      </article>
+
+      <!-- Roku -->
+      <article class="client" style="--c:var(--roku)">
+        <div>
+          <h3><img class="logo" src="logos/roku.svg" alt="Roku"></h3>
+          <p>The streaming platform behind Roku TVs and streaming players in tens of millions of US homes, plus The Roku Channel, its free ad-supported home for movies, shows and live TV.</p>
+        </div>
+        <div class="need">
+          <h4>What the brand needs from paid media</h4>
+          <ul><li>Channel downloads</li><li>Holiday awareness</li><li>Advertiser sign-ups</li></ul>
+        </div>
+      </article>
+
+      <article class="camp" style="--c:var(--roku)">
+        <div class="top"><span class="who">Roku</span><span class="obj">Downloads</span></div>
+        <h3>Free TV in your pocket</h3>
+        <p class="pitch">Grow downloads of The Roku Channel app by selling free movies and live TV, no subscription needed.</p>
+        <dl>
+          <div><dt>Platforms</dt><dd class="plat"><b>Google App campaigns</b><b>Meta</b></dd></div>
+          <div><dt>Audience</dt><dd>Cord-cutters, streaming-service interests, Roku device owners</dd></div>
+          <div><dt>Creative</dt><dd>Title-led video, “Watch free” static ads, playable trailer cuts</dd></div>
+          <div><dt>Optimised for</dt><dd>Cost per download and first-stream event</dd></div>
+        </dl>
+      </article>
+
+      <article class="camp" style="--c:var(--roku)">
+        <div class="top"><span class="who">Roku</span><span class="obj">Awareness</span></div>
+        <h3>The holiday streaming push</h3>
+        <p class="pitch">Keep Roku players and Roku TVs top of mind in the Black Friday to Christmas buying window.</p>
+        <dl>
+          <div><dt>Platforms</dt><dd class="plat"><b>Meta</b><b>YouTube</b><b>Google Search</b></dd></div>
+          <div><dt>Audience</dt><dd>Gift shoppers, TV and electronics in-market segments</dd></div>
+          <div><dt>Creative</dt><dd>Gift-guide video, deal-led statics with retailer messaging</dd></div>
+          <div><dt>Optimised for</dt><dd>Reach, search click-through, retailer page visits</dd></div>
+        </dl>
+      </article>
+
+      <article class="camp" style="--c:var(--roku)">
+        <div class="top"><span class="who">Roku</span><span class="obj">B2B leads</span></div>
+        <h3>Bring advertisers to the big screen</h3>
+        <p class="pitch">Get small and mid-size businesses to sign up for Roku's self-serve TV advertising.</p>
+        <dl>
+          <div><dt>Platforms</dt><dd class="plat"><b>LinkedIn</b><b>Google Search</b></dd></div>
+          <div><dt>Audience</dt><dd>Marketing managers, SMB owners, agency media buyers</dd></div>
+          <div><dt>Creative</dt><dd>Lead-gen forms, “Your ad on TV” explainer video</dd></div>
+          <div><dt>Optimised for</dt><dd>Cost per qualified lead, synced to Salesforce</dd></div>
+        </dl>
+      </article>
+
+      <!-- Pandora -->
+      <article class="client" style="--c:var(--pandora)">
+        <div>
+          <h3><img class="logo" src="logos/pandora.svg" alt="Pandora"></h3>
+          <p>The personalised music and podcast service, now part of SiriusXM. Free with ads, or ad-free with Pandora Plus and Premium, built on the Music Genome Project.</p>
+        </div>
+        <div class="need">
+          <h4>What the brand needs from paid media</h4>
+          <ul><li>Paid subscriptions</li><li>Re-engaged listeners</li><li>Brand partners</li></ul>
+        </div>
+      </article>
+
+      <article class="camp" style="--c:var(--pandora)">
+        <div class="top"><span class="who">Pandora</span><span class="obj">Subscriptions</span></div>
+        <h3>Start your Premium trial</h3>
+        <p class="pitch">Convert free listeners into Pandora Premium and Plus trials with an ad-free, on-demand pitch.</p>
+        <dl>
+          <div><dt>Platforms</dt><dd class="plat"><b>Meta</b><b>Google Search</b></dd></div>
+          <div><dt>Audience</dt><dd>Active free-tier listeners, competitor-brand searchers</dd></div>
+          <div><dt>Creative</dt><dd>“No ads, any song” video, offer-led statics, email follow-up</dd></div>
+          <div><dt>Optimised for</dt><dd>Cost per trial start</dd></div>
+        </dl>
+      </article>
+
+      <article class="camp" style="--c:var(--pandora)">
+        <div class="top"><span class="who">Pandora</span><span class="obj">Re-engagement</span></div>
+        <h3>Your stations missed you</h3>
+        <p class="pitch">Bring lapsed users back into the app with their own stations and new personalised features.</p>
+        <dl>
+          <div><dt>Platforms</dt><dd class="plat"><b>Google App engagement</b><b>Meta</b></dd></div>
+          <div><dt>Audience</dt><dd>Installed users inactive 30+ days, CRM lists via Lotame</dd></div>
+          <div><dt>Creative</dt><dd>Deep-linked ads opening the right station or podcast</dd></div>
+          <div><dt>Optimised for</dt><dd>Cost per re-opened session</dd></div>
+        </dl>
+      </article>
+
+      <article class="camp" style="--c:var(--pandora)">
+        <div class="top"><span class="who">Pandora</span><span class="obj">B2B leads</span></div>
+        <h3>Audio advertising for brands</h3>
+        <p class="pitch">Reach media planners who buy audio, and show them what Pandora's listeners offer advertisers.</p>
+        <dl>
+          <div><dt>Platforms</dt><dd class="plat"><b>LinkedIn</b><b>LiveIntent email</b></dd></div>
+          <div><dt>Audience</dt><dd>Brand marketers, agency planners, audio and media buyers</dd></div>
+          <div><dt>Creative</dt><dd>Document ads, case-study carousels, newsletter placements</dd></div>
+          <div><dt>Optimised for</dt><dd>Form fills and content downloads</dd></div>
+        </dl>
+      </article>
+
+      <div class="endcap">
+        <p class="d" style="font-size:clamp(36px,3.6vw,54px)">Every campaign, set up end to end.</p>
+        <p class="muted">Trafficking in GAM and CM360, creative uploads, QA before launch, and weekly reporting with clear next steps.</p>
+        <a class="btn solid" style="align-self:flex-start;border-color:var(--ink)" href="#contact">Talk about a campaign</a>
+      </div>
+    </div>
+  </div>
+  <p class="note wrap">Campaign cards show each objective and how it was set up. Performance figures belong to the clients and aren't published here.</p>
+</section>
+
+<!-- SEO -->
+<section id="seo" class="seo sec wrap" aria-labelledby="seo-h">
+  <div class="seo-grid">
+    <div>
+      <h2 id="seo-h" class="h2 d rv">SEO for Simal Technologies</h2>
+      <p class="lede rv">Simal Technologies is a Dubai IT distributor with more than 20 years in the market, supplying brands like Crucial, Micron, TeamGroup and Ugreen to businesses across the Middle East, Africa, CIS and the GCC. Its buyers search for “[brand] distributor in UAE”, so every brand needed its own page that Google would trust for that exact search.</p>
+      <div class="seo-meta rv"><span>Freelance project</span><span>B2B IT distribution</span><span>WordPress + Rank Math</span><span>simalme.com</span></div>
+      <ol class="steps">
+        <li class="rv"><div><b>Keyword map by brand and intent</b><span>“[brand] distributor in UAE”, “[brand] wholesale in Dubai” and broader terms like “best IT distributor”, each mapped to one page.</span></div></li>
+        <li class="rv"><div><b>A landing page per brand</b><span>Dedicated pages for Crucial and Micron, TeamGroup and Ugreen, plus an about page built around “IT distributor in UAE”.</span></div></li>
+        <li class="rv"><div><b>Titles written for the search</b><span>“Official TeamGroup Distributor In UAE”, “Authorized Crucial &amp; Micron Distributor in Dubai, UAE”, set in Rank Math with matching meta descriptions.</span></div></li>
+        <li class="rv"><div><b>Review schema for star ratings</b><span>Structured data that shows a 4.9-star rating right in the Crucial search results.</span></div></li>
+        <li class="rv"><div><b>Clear “authorized distributor” wording</b><span>Plain statements Google can quote, so its AI Overview now names Simal as an authorized Ugreen distributor.</span></div></li>
+      </ol>
+    </div>
+    <div class="serp rv" aria-label="Where Simal Technologies ranks on Google">
+      <div class="bar">
+        <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="#5f6368" stroke-width="2"/><path d="M15.5 15.5 21 21" stroke="#5f6368" stroke-width="2" stroke-linecap="round"/></svg>
+        <span class="typed" id="typed">crucial wholesale in dubai</span>
+      </div>
+      <div class="kw on" data-q="crucial wholesale in dubai"><div><div class="q">crucial wholesale in dubai</div><div class="t">Authorized Crucial &amp; Micron Distributor in Dubai, UAE</div><div class="u">simalme.com › crucial-authorized-distributor <span class="stars">★★★★★ 4.9</span></div></div><div class="rank"><b>#1</b><span>on Google</span></div></div>
+      <div class="kw" data-q="Crucial Distributor in UAE"><div><div class="q">Crucial distributor in UAE</div><div class="t">Authorized Crucial &amp; Micron Distributor in Dubai, UAE</div><div class="u">simalme.com › crucial-authorized-distributor <span class="stars">★★★★★ 4.9</span></div></div><div class="rank"><b>#2</b><span>on Google</span></div></div>
+      <div class="kw" data-q="Teamgroup Distributor in UAE"><div><div class="q">TeamGroup distributor in UAE</div><div class="t">Official TeamGroup Distributor In UAE</div><div class="u">simalme.com › teamgroup-distributor</div></div><div class="rank"><b>#2</b><span>after brand site</span></div></div>
+      <div class="kw" data-q="Ugreen Distributor in UAE"><div><div class="q">Ugreen distributor in UAE</div><div class="t">Named in Google's AI Overview as an authorized distributor</div><div class="u">Listed first under “Authorized Distributors and Suppliers”</div></div><div class="rank ai"><b>AI</b><span>Overview</span></div></div>
+      <div class="kw" data-q="Best IT Distributor"><div><div class="q">Best IT distributor</div><div class="t">IT Distributor In UAE – 20+ Years Of Trusted IT Solution</div><div class="u">simalme.com › about-it-distributor-in-uae</div></div><div class="rank"><b>P1</b><span>page one</span></div></div>
+      <small>Google results checked in the UAE, August 2025.</small>
+    </div>
+  </div>
+</section>
+
+<!-- INSTAGRAM -->
+<section id="social" class="sec wrap" aria-labelledby="ig-h">
+  <div class="ig-grid">
+    <div class="phone rv" aria-hidden="true">
+      <div class="screen">
+        <div class="ig-head">
+          <div class="ig-av"><span>AP</span></div>
+          <div class="ig-stats"><div><b>128</b>posts</div><div><b>4.2k</b>followers</div><div><b>310</b>following</div></div>
+        </div>
+        <div class="ig-bio"><b>Ayan Pasha</b>Performance marketing · Dubai<br>Paid media, SEO &amp; social for growing brands</div>
+        <div class="ig-tiles">
+          <div class="tile">Google Ads tip #12</div><div class="tile">Before / after</div><div class="tile">Reel: ad QA</div>
+          <div class="tile">Client launch</div><div class="tile">Meta myths</div><div class="tile">SEO checklist</div>
+          <div class="tile">Behind the build</div><div class="tile">Weekly report</div><div class="tile">Q&amp;A</div>
+        </div>
+      </div>
+    </div>
+    <div class="ig-copy">
+      <h2 id="ig-h" class="h2 d rv">Instagram</h2>
+      <p class="lede rv">I run Instagram accounts for small businesses and individuals, and share what I learn about paid media on my own. The work is planning, content and the steady posting rhythm that turns profile visits into enquiries.</p>
+      <div class="pillars rv">
+        <div><b>Content plan</b><span>Monthly calendar built on three or four pillars that match what the business sells.</span></div>
+        <div><b>Reels &amp; carousels</b><span>Short-form video and swipeable posts designed for saves and shares.</span></div>
+        <div><b>Profile set-up</b><span>Bio, highlights and link-in-bio that point visitors to one clear action.</span></div>
+        <div><b>Monthly reporting</b><span>Reach, profile visits and enquiries, with what to post more of next month.</span></div>
+      </div>
+      <p style="margin-top:28px"><a class="btn" href="https://www.instagram.com/" target="_blank" rel="noopener">Follow on Instagram</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services" class="sec wrap" style="padding-top:0" aria-labelledby="svc-h">
+  <h2 id="svc-h" class="h2 d rv">Services</h2>
+  <ul class="svc">
+    <li class="open"><button aria-expanded="true"><span class="t">Paid search</span><span class="pm" aria-hidden="true">+</span></button>
+      <div class="body"><div><div class="inner"><p>Google Ads search, app and Performance Max campaigns, from keyword research and account structure to bidding, budgets and weekly optimisation.</p><ul><li>Google Ads</li><li>App campaigns</li><li>Performance Max</li><li>Budget pacing</li></ul></div></div></div></li>
+    <li><button aria-expanded="false"><span class="t">Paid social</span><span class="pm" aria-hidden="true">+</span></button>
+      <div class="body"><div><div class="inner"><p>Meta and LinkedIn campaigns for installs, sign-ups, leads and reach, with audiences, lookalikes and creative testing set up properly from day one.</p><ul><li>Meta Ads Manager</li><li>LinkedIn Campaign Manager</li><li>Lead gen forms</li><li>Creative testing</li></ul></div></div></div></li>
+    <li><button aria-expanded="false"><span class="t">Ad trafficking &amp; QA</span><span class="pm" aria-hidden="true">+</span></button>
+      <div class="body"><div><div class="inner"><p>Trafficking, tagging and creative uploads, then a QA pass on every link, pixel and placement before anything goes live.</p><ul><li>Google Ad Manager</li><li>CM360</li><li>Lotame</li><li>Cerebrus</li></ul></div></div></div></li>
+    <li><button aria-expanded="false"><span class="t">Analytics &amp; reporting</span><span class="pm" aria-hidden="true">+</span></button>
+      <div class="body"><div><div class="inner"><p>Conversion tracking set up with GA4 and Tag Manager, then dashboards in Looker Studio and weekly reports that show spend, results and what to change next.</p><ul><li>Google Analytics 4</li><li>Google Tag Manager</li><li>Looker Studio</li><li>Search Console</li><li>Meta Events Manager</li><li>Excel &amp; Sheets</li></ul></div></div></div></li>
+    <li><button aria-expanded="false"><span class="t">SEO</span><span class="pm" aria-hidden="true">+</span></button>
+      <div class="body"><div><div class="inner"><p>Keyword mapping, on-page optimisation, schema and technical fixes for WordPress sites, aimed at the searches that bring buyers.</p><ul><li>Rank Math</li><li>Keyword research</li><li>Local SEO</li><li>Schema</li></ul></div></div></div></li>
+    <li><button aria-expanded="false"><span class="t">Email marketing</span><span class="pm" aria-hidden="true">+</span></button>
+      <div class="body"><div><div class="inner"><p>Campaigns and newsletters built, segmented and sent, plus paid placements inside other publishers' newsletters.</p><ul><li>Brevo</li><li>Salesforce</li><li>LiveIntent</li></ul></div></div></div></li>
+    <li><button aria-expanded="false"><span class="t">Social &amp; WordPress</span><span class="pm" aria-hidden="true">+</span></button>
+      <div class="body"><div><div class="inner"><p>Instagram account management for small businesses and WordPress websites that are easy for the owner to update.</p><ul><li>Instagram</li><li>Content calendars</li><li>WordPress CMS</li></ul></div></div></div></li>
+  </ul>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="exp sec wrap" aria-labelledby="exp-h">
+  <h2 id="exp-h" class="h2 d rv">Experience</h2>
+  <ol class="timeline">
+    <li class="rv"><span class="when">Oct 2023 – Mar 2025</span><h3>Digital Marketing Associate, Media Ops</h3><span class="org">Theorem Digital Solutions</span>
+      <ul><li>Set up, trafficked and QA'd paid campaigns for US clients</li><li>Uploaded creatives and supported Google Ads optimisation, reporting and budgets</li><li>Assisted on ad creatives and email campaigns</li></ul></li>
+    <li class="rv"><span class="when">Mar 2025 – Nov 2026</span><h3>Digital Marketing Executive</h3><span class="org">Theorem Digital Solutions</span>
+      <ul><li>Managed Google, Meta and LinkedIn Ads for Pandora, Roku and iHeartRadio</li><li>Owned campaign setup end to end, from trafficking to reporting</li><li>Ran team meetings and handled client escalations</li></ul></li>
+    <li class="rv"><span class="when">Ongoing</span><h3>Freelance Marketing Consultant</h3><span class="org">Dubai clients</span>
+      <ul><li>SEO for Simal Technologies with Rank Math</li><li>WordPress websites built and maintained</li><li>Instagram accounts managed for small businesses</li></ul></li>
+  </ol>
+  <div class="tools">
+    <div class="rv"><h4>Ad managers</h4><p>Google Ads, Meta Ads Manager, LinkedIn Campaign Manager</p></div>
+    <div class="rv"><h4>Ad tech &amp; trafficking</h4><p>Google Ad Manager, CM360, Salesforce, LiveIntent, Lotame, Cerebrus</p></div>
+    <div class="rv"><h4>Analytics &amp; reporting</h4><p>Google Analytics 4, Google Tag Manager, Looker Studio, Google Search Console, Meta Events Manager, Excel &amp; Google Sheets</p></div>
+    <div class="rv"><h4>Web, SEO &amp; email</h4><p>WordPress, Rank Math, Brevo</p></div>
+    <div class="rv"><h4>Education</h4><p>Bachelor of Computer Applications (BCA)<br>St. Joseph's First Grade College, Mysore<br>2020 – 2023</p></div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact sec wrap" aria-labelledby="c-h">
+  <h2 id="c-h" class="big d"><span>Let's run</span><span>your next one.</span></h2>
+  <a class="mail" href="mailto:Ayanpashadxb@gmail.com">Ayanpashadxb@gmail.com</a>
+  <div class="cgrid">
+    <a href="tel:+971506893559"><small>Phone</small><b>+971 50 689 3559</b></a>
+    <a href="https://wa.me/971506893559" target="_blank" rel="noopener"><small>WhatsApp</small><b>Message me</b></a>
+    <a href="https://www.linkedin.com/in/ayan-pasha-a27448288" target="_blank" rel="noopener"><small>LinkedIn</small><b>ayan-pasha</b></a>
+    <div><small>Based in</small><b>Dubai, UAE</b></div>
+  </div>
+  <div class="ctas">
+    <a class="btn solid" href="Ayan_Pasha_Digital_Marketing_Executive_Resume.pdf" download>Download resume (PDF)</a>
+    <a class="btn ghost" href="mailto:Ayanpashadxb@gmail.com">Send an email</a>
+  </div>
+</section>
+</main>
+<footer><span>© 2026 Ayan Pasha</span><span>Performance &amp; paid media · Dubai</span></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+<script>
+// services accordion (works without GSAP)
+document.querySelectorAll('.svc button').forEach(b=>b.addEventListener('click',()=>{
+  const li=b.parentElement, open=!li.classList.contains('open');
+  li.classList.toggle('open',open); b.setAttribute('aria-expanded',open);
+}));
+
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(!window.gsap || reduce){
+  document.documentElement.classList.remove('js');
+} else {
+  gsap.registerPlugin(ScrollTrigger);
+  if(window.Lenis){
+    const lenis=window.lenis=new Lenis({lerp:.1});
+    lenis.on('scroll',ScrollTrigger.update);
+    gsap.ticker.add(t=>lenis.raf(t*1000)); gsap.ticker.lagSmoothing(0);
+    document.querySelectorAll('a[href^="#"]').forEach(a=>a.addEventListener('click',e=>{
+      const t=document.querySelector(a.getAttribute('href')); if(t){e.preventDefault();lenis.scrollTo(t)}
+    }));
+  }
+
+  // hero: split name into letters, orchestrated load
+  document.querySelectorAll('.hero-name .row').forEach(r=>{
+    r.innerHTML=[...r.textContent].map(c=>`<span class="ch">${c}</span>`).join('');
+  });
+  gsap.timeline({defaults:{ease:'expo.out'}})
+    .from('.hero-name .ch',{yPercent:110,duration:1.3,stagger:.05})
+    .from('.portrait',{scale:.6,rotate:-12,opacity:0,duration:1.1},'-=1')
+    .from('.hero-top p,.hero-foot',{y:24,opacity:0,duration:1,stagger:.1},'-=.9');
+  // name drifts apart as you scroll away
+  gsap.to('.hero-name .row:first-child',{xPercent:-8,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+  gsap.to('.hero-name .row:last-child',{xPercent:6,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}});
+
+  // generic reveals
+  gsap.utils.toArray('.rv').forEach(el=>gsap.to(el,{opacity:1,y:0,duration:1,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 88%'}}));
+
+  // counters
+  document.querySelectorAll('[data-count]').forEach(el=>{
+    const o={v:0},end=+el.dataset.count,suf=el.dataset.suffix||'';
+    gsap.to(o,{v:end,duration:1.4,ease:'power2.out',scrollTrigger:{trigger:el,start:'top 90%'},onUpdate:()=>el.textContent=Math.round(o.v)+suf});
+  });
+
+  // campaigns: pinned horizontal scroll on desktop
+  ScrollTrigger.matchMedia({
+    '(min-width:861px)':()=>{
+      const track=document.querySelector('.htrack');
+      const dist=()=>track.scrollWidth-innerWidth;
+      gsap.to(track,{x:()=>-dist(),ease:'none',scrollTrigger:{trigger:'.hpin',start:'top top',end:()=>'+='+dist(),pin:true,scrub:1,invalidateOnRefresh:true}});
+    }
+  });
+
+  // SEO: rankings pop in, search box types each query and highlights its result
+  gsap.from('.kw .rank',{scale:.4,opacity:0,duration:.8,ease:'back.out(2)',stagger:.12,scrollTrigger:{trigger:'.serp',start:'top 75%'}});
+  const rows=[...document.querySelectorAll('.kw')], typed=document.getElementById('typed');
+  let i=0;
+  ScrollTrigger.create({trigger:'.serp',start:'top 80%',once:true,onEnter:()=>setInterval(()=>{
+    i=(i+1)%rows.length;
+    rows.forEach((r,j)=>r.classList.toggle('on',j===i));
+    const s=rows[i].dataset.q,o={n:0};
+    gsap.to(o,{n:s.length,duration:s.length*.04,ease:'none',onUpdate:()=>typed.textContent=s.slice(0,Math.round(o.n))});
+  },2800)});
+
+  // phone tilts upright as it enters
+  gsap.fromTo('.phone',{rotate:-14,y:80},{rotate:-4,y:0,ease:'none',scrollTrigger:{trigger:'#social',start:'top bottom',end:'center center',scrub:true}});
+
+  // contact headline slides in from opposite sides
+  gsap.from('.contact .big span:first-child',{xPercent:-30,ease:'none',scrollTrigger:{trigger:'.contact',start:'top bottom',end:'top 30%',scrub:true}});
+  gsap.from('.contact .big span:last-child',{xPercent:30,ease:'none',scrollTrigger:{trigger:'.contact',start:'top bottom',end:'top 30%',scrub:true}});
+}
+</script>
+</body>
+</html>
